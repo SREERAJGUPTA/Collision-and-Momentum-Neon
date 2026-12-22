@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "billiards-oblique",
+  "title": "Worksheet 02 — Billiards & Oblique 2D Impact",
+  "model": "rigid-2d",
+  "gravity": 9.81,
+  "floorFrictionMu": 0,
+  "defaultRestitutionRule": "min",
+  "pairRestitutionOverrides": {},
+  "stickyMode": "off",
+  "systemIncludesWalls": false,
+  "time": 0,
+  "bodies": [
+    {
+      "id": "A",
+      "label": "A",
+      "kind": "puck",
+      "mass": 1,
+      "radius": 0.25,
+      "position": {
+        "x": -1.5,
+        "y": 0
+      },
+      "velocity": {
+        "x": 5,
+        "y": 0
+      },
+      "restitution": 1,
+      "material": "ivory-enamel",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B",
+      "label": "B",
+      "kind": "puck",
+      "mass": 1,
+      "radius": 0.25,
+      "position": {
+        "x": 0.3,
+        "y": 0.4
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    }
+  ],
+  "walls": [],
+  "spring": null,
+  "cradle": null,
+  "recoil": null,
+  "compliantWall": null,
+  "dissipatedEnergy": 0,
+  "externalWork": 0,
+  "externalImpulse": {
+    "x": 0,
+    "y": 0
+  }
+}

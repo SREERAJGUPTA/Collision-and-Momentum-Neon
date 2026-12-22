@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "recoil-launcher",
+  "title": "Worksheet 05 — Recoil & Internal Impulse Launcher",
+  "model": "recoil",
+  "gravity": 9.81,
+  "floorFrictionMu": 0,
+  "defaultRestitutionRule": "min",
+  "pairRestitutionOverrides": {},
+  "stickyMode": "off",
+  "systemIncludesWalls": false,
+  "time": 0,
+  "bodies": [
+    {
+      "id": "L",
+      "label": "A",
+      "kind": "cart",
+      "mass": 1,
+      "radius": 0.22,
+      "position": {
+        "x": -0.225,
+        "y": 0
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "restitution": 1,
+      "material": "ivory-enamel",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "R",
+      "label": "B",
+      "kind": "cart",
+      "mass": 3,
+      "radius": 0.22,
+      "position": {
+        "x": 0.225,
+        "y": 0
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "restitution": 1,
+      "material": "satin-brass",
+      "pattern": "dashed",
+      "locked": false
+    }
+  ],
+  "walls": [],
+  "spring": null,
+  "cradle": null,
+  "recoil": {
+    "leftBodyId": "L",
+    "rightBodyId": "R",
+    "impulseJ": 3,
+    "reservoirEnergy": 12,
+    "energyUsed": 0,
+    "externallyHeld": false,
+    "fired": false,
+    "fireTime": 0.15
+  },
+  "compliantWall": null,
+  "dissipatedEnergy": 0,
+  "externalWork": 0,
+  "externalImpulse": {
+    "x": 0,
+    "y": 0
+  }
+}
