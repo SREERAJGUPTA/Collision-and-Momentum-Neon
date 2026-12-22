@@ -1,0 +1,269 @@
+{
+  "generatedAt": "2026-12-20T17:49:35.647Z",
+  "host": {
+    "platform": "win32",
+    "arch": "x64",
+    "cpus": 8,
+    "cpuModel": "Intel(R) Core(TM) i5-8300H CPU @ 2.30GHz",
+    "totalMemGB": 15.8,
+    "nodeVersion": "v26.15.0"
+  },
+  "browsers": {
+    "chromium": {
+      "available": true,
+      "version": "159.0.8154.108"
+    },
+    "webkit": {
+      "available": true,
+      "version": "27.2"
+    },
+    "firefox": {
+      "available": false,
+      "reason": "firefox.exe absent in ms-playwright/firefox-1589"
+    }
+  },
+  "performance": {
+    "10-body": {
+      "fps": 59.7,
+      "frameMs": 1.8,
+      "peakCols": 0,
+      "events": 0,
+      "memMB": 10.9,
+      "drift": 0
+    },
+    "30-body": {
+      "fps": 60.1,
+      "frameMs": 2.4,
+      "peakCols": 6,
+      "events": 78,
+      "memMB": 13.6,
+      "drift": 4.263256414560601e-14
+    },
+    "60-body": {
+      "fps": 60.1,
+      "frameMs": 2.8,
+      "peakCols": 5,
+      "events": 113,
+      "memMB": 16.2,
+      "drift": 2.842170943040401e-14
+    },
+    "p95InputToPaintMs": 24.4
+  },
+  "tests": [
+    {
+      "id": "E2E-01",
+      "browser": "chromium",
+      "title": "Subpath load & opening air-track initial state",
+      "status": "passed",
+      "detail": "mA=2, vxA=3"
+    },
+    {
+      "id": "E2E-02",
+      "browser": "chromium",
+      "title": "Opening elastic collision (+1, +4 m/s, P=+6, K=9 J)",
+      "status": "passed",
+      "detail": "vA=1.000, vB=4.000, P=6.000, K=9.000, evts=1"
+    },
+    {
+      "id": "E2E-03",
+      "browser": "chromium",
+      "title": "Depth switching preserves paused bodies, time, v & events",
+      "status": "passed",
+      "detail": "t=0.6326->0.6326->0.6326"
+    },
+    {
+      "id": "E2E-04",
+      "browser": "chromium",
+      "title": "Rigid collision event card has impulse glyph (no fake peak force)",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "E2E-05",
+      "browser": "chromium",
+      "title": "Past edit creates labelled branch preserving original run",
+      "status": "passed",
+      "detail": "branches=2"
+    },
+    {
+      "id": "E2E-06",
+      "browser": "chromium",
+      "title": "All 9 editable investigations load & run",
+      "status": "passed",
+      "detail": "9/9 labs verified"
+    },
+    {
+      "id": "E2E-07",
+      "browser": "chromium",
+      "title": "Compliant wall Force-Time Lab produces finite Δt & F_peak badge",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "E2E-08",
+      "browser": "chromium",
+      "title": "Invalid JSON import rejected without corrupting scene",
+      "status": "passed",
+      "detail": "Import rejected — bodies[0] (X).mass: bodies[0] (X) has non-positive or non-finite mass (-5). Mass must be > 0 kg. · bodies[0] (X).restitution: bodies[0] (X) restitution e = 1.5 must lie in [0, 1]. Values above 1 require extra internal energy.. Current scene preserved.×"
+    },
+    {
+      "id": "E2E-09",
+      "browser": "chromium",
+      "title": "Place 6 bodies sequentially without tray closing",
+      "status": "passed",
+      "detail": "count=6"
+    },
+    {
+      "id": "E2E-10",
+      "browser": "chromium",
+      "title": "Undo and Redo preserve consistent object counts",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "E2E-11",
+      "browser": "chromium",
+      "title": "Immersive mode enter & Escape exit restore layout",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "E2E-12",
+      "browser": "chromium",
+      "title": "High-contrast & reduced-motion attributes toggle cleanly",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "E2E-KBD",
+      "browser": "chromium",
+      "title": "Keyboard arrow nudge moves selected body +0.1 m",
+      "status": "passed",
+      "detail": "x: -1.00 -> -0.90"
+    },
+    {
+      "id": "E2E-CANCEL",
+      "browser": "chromium",
+      "title": "Cancelled drag (Escape) restores exact prior coordinates",
+      "status": "passed",
+      "detail": "x=-0.900 expected -0.900"
+    },
+    {
+      "id": "E2E-CSV",
+      "browser": "chromium",
+      "title": "CSV export includes exact pre-impact & post-impact rows",
+      "status": "passed",
+      "detail": "bytes=1721"
+    },
+    {
+      "id": "E2E-SW",
+      "browser": "chromium",
+      "title": "Service Worker registers under nested subpath",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "E2E-PERSIST",
+      "browser": "chromium",
+      "title": "Pinned trial persists across page reload via localStorage",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "E2E-BG",
+      "browser": "chromium",
+      "title": "Tab visibility restoration clamps dt without runaway jump",
+      "status": "passed",
+      "detail": "Δt=0.250 s"
+    },
+    {
+      "id": "PERF-10-body",
+      "browser": "chromium",
+      "title": "10-body active sandbox benchmark",
+      "status": "passed",
+      "detail": "fps=59.7, frameMs=1.8, events=0, memMB=10.9"
+    },
+    {
+      "id": "PERF-30-body",
+      "browser": "chromium",
+      "title": "30-body active sandbox benchmark",
+      "status": "passed",
+      "detail": "fps=60.1, frameMs=2.4, events=78, memMB=13.6"
+    },
+    {
+      "id": "PERF-60-body",
+      "browser": "chromium",
+      "title": "60-body active sandbox benchmark",
+      "status": "passed",
+      "detail": "fps=60.1, frameMs=2.8, events=113, memMB=16.2"
+    },
+    {
+      "id": "PERF-LATENCY",
+      "browser": "chromium",
+      "title": "p95 input-to-paint latency under 50 ms target",
+      "status": "passed",
+      "detail": "p95=24.4 ms"
+    },
+    {
+      "id": "E2E-ZOOM200",
+      "browser": "chromium",
+      "title": "200% zoom equivalent (683×384) keeps Play reachable",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "E2E-13",
+      "browser": "chromium",
+      "title": "Mobile 390×844 layout has zero horizontal overflow",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "E2E-ERR",
+      "browser": "chromium",
+      "title": "Zero uncaught console or page errors",
+      "status": "passed",
+      "detail": ""
+    },
+    {
+      "id": "E2E-01",
+      "browser": "webkit",
+      "title": "Subpath load & opening air-track initial state",
+      "status": "passed",
+      "detail": "mA=2, vxA=3"
+    },
+    {
+      "id": "E2E-02",
+      "browser": "webkit",
+      "title": "Opening elastic collision (+1, +4 m/s, P=+6, K=9 J)",
+      "status": "passed",
+      "detail": "vA=1.000, vB=4.000, P=6.000, K=9.000, evts=1"
+    },
+    {
+      "id": "E2E-03",
+      "browser": "webkit",
+      "title": "Depth switching preserves paused bodies, time, v & events",
+      "status": "passed",
+      "detail": "t=0.7250->0.7250->0.7250"
+    },
+    {
+      "id": "E2E-05",
+      "browser": "webkit",
+      "title": "Past edit creates labelled branch preserving original run",
+      "status": "passed",
+      "detail": "branches=2"
+    },
+    {
+      "id": "E2E-ERR",
+      "browser": "webkit",
+      "title": "Zero uncaught console or page errors",
+      "status": "passed",
+      "detail": ""
+    }
+  ],
+  "summary": {
+    "total": 30,
+    "passed": 30,
+    "failed": 0
+  }
+}

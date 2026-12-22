@@ -1,0 +1,29 @@
+{
+  "name": "sakura-atelier-collision-momentum-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sakura Atelier — Collision & Momentum Studio: standalone interactive physics laboratory for Grades 9–12, Olympiad and JEE Advanced learners.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "e2e": "node tests/e2e/run-e2e.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "^1.58.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}

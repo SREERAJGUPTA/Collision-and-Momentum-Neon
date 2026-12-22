@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "newtons-cradle",
+  "title": "Worksheet 04 — Newton's Cradle (Hertzian Contact)",
+  "model": "cradle",
+  "gravity": 9.81,
+  "floorFrictionMu": 0,
+  "defaultRestitutionRule": "min",
+  "pairRestitutionOverrides": {},
+  "stickyMode": "off",
+  "systemIncludesWalls": false,
+  "time": 0,
+  "bodies": [
+    {
+      "id": "b0",
+      "label": "1",
+      "kind": "cradle-ball",
+      "mass": 0.1,
+      "radius": 0.05,
+      "position": {
+        "x": -0.2835,
+        "y": 0.0058
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "restitution": 1,
+      "material": "polished-steel",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "b1",
+      "label": "2",
+      "kind": "cradle-ball",
+      "mass": 0.1,
+      "radius": 0.05,
+      "position": {
+        "x": -0.1,
+        "y": 0
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "restitution": 1,
+      "material": "polished-steel",
+      "pattern": "dashed",
+      "locked": false
+    },
+    {
+      "id": "b2",
+      "label": "3",
+      "kind": "cradle-ball",
+      "mass": 0.1,
+      "radius": 0.05,
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "restitution": 1,
+      "material": "polished-steel",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "b3",
+      "label": "4",
+      "kind": "cradle-ball",
+      "mass": 0.1,
+      "radius": 0.05,
+      "position": {
+        "x": 0.1,
+        "y": 0
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "restitution": 1,
+      "material": "polished-steel",
+      "pattern": "dashed",
+      "locked": false
+    },
+    {
+      "id": "b4",
+      "label": "5",
+      "kind": "cradle-ball",
+      "mass": 0.1,
+      "radius": 0.05,
+      "position": {
+        "x": 0.2,
+        "y": 0
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "restitution": 1,
+      "material": "polished-steel",
+      "pattern": "solid",
+      "locked": false
+    }
+  ],
+  "walls": [],
+  "spring": null,
+  "cradle": {
+    "ballCount": 5,
+    "ballMass": 0.1,
+    "ballRadius": 0.05,
+    "linkLength": 0.6,
+    "gravity": 9.81,
+    "stiffnessK": 5000000,
+    "dampingC": 0,
+    "releaseAnglesDeg": [
+      -8,
+      0,
+      0,
+      0,
+      0
+    ],
+    "substepDt": 0.000005,
+    "maxCompression": 0,
+    "liftedCount": 1
+  },
+  "recoil": null,
+  "compliantWall": null,
+  "dissipatedEnergy": 0,
+  "externalWork": 0,
+  "externalImpulse": {
+    "x": 0,
+    "y": 0
+  }
+}

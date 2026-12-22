@@ -1,0 +1,641 @@
+{
+  "schemaVersion": 1,
+  "id": "sandbox-30-bodies",
+  "title": "Worksheet 08 — 30-Body Elastic 2D Sandbox",
+  "model": "rigid-2d",
+  "gravity": 9.81,
+  "floorFrictionMu": 0,
+  "defaultRestitutionRule": "min",
+  "pairRestitutionOverrides": {},
+  "stickyMode": "off",
+  "systemIncludesWalls": false,
+  "time": 0,
+  "bodies": [
+    {
+      "id": "B01",
+      "label": "1",
+      "kind": "puck",
+      "mass": 1,
+      "radius": 0.165,
+      "position": {
+        "x": -2.5,
+        "y": -1.6
+      },
+      "velocity": {
+        "x": -1.217,
+        "y": 1.115
+      },
+      "restitution": 1,
+      "material": "ivory-enamel",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B02",
+      "label": "2",
+      "kind": "puck",
+      "mass": 1.5,
+      "radius": 0.19,
+      "position": {
+        "x": -1.5,
+        "y": -1.6
+      },
+      "velocity": {
+        "x": 0.184,
+        "y": -2.092
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B03",
+      "label": "3",
+      "kind": "puck",
+      "mass": 2,
+      "radius": 0.215,
+      "position": {
+        "x": -0.5,
+        "y": -1.6
+      },
+      "velocity": {
+        "x": 1.552,
+        "y": 2.024
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B04",
+      "label": "4",
+      "kind": "puck",
+      "mass": 0.5,
+      "radius": 0.14,
+      "position": {
+        "x": 0.5,
+        "y": -1.6
+      },
+      "velocity": {
+        "x": -2.954,
+        "y": -0.523
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B05",
+      "label": "5",
+      "kind": "puck",
+      "mass": 1,
+      "radius": 0.165,
+      "position": {
+        "x": 1.5,
+        "y": -1.6
+      },
+      "velocity": {
+        "x": 1.013,
+        "y": -0.644
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B06",
+      "label": "6",
+      "kind": "puck",
+      "mass": 1.5,
+      "radius": 0.19,
+      "position": {
+        "x": 2.5,
+        "y": -1.6
+      },
+      "velocity": {
+        "x": -0.428,
+        "y": 1.593
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B07",
+      "label": "7",
+      "kind": "puck",
+      "mass": 2,
+      "radius": 0.215,
+      "position": {
+        "x": -2.5,
+        "y": -0.8
+      },
+      "velocity": {
+        "x": -0.968,
+        "y": -1.864
+      },
+      "restitution": 1,
+      "material": "ivory-enamel",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B08",
+      "label": "8",
+      "kind": "puck",
+      "mass": 0.5,
+      "radius": 0.14,
+      "position": {
+        "x": -1.5,
+        "y": -0.8
+      },
+      "velocity": {
+        "x": 2.395,
+        "y": 0.875
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B09",
+      "label": "9",
+      "kind": "puck",
+      "mass": 1,
+      "radius": 0.165,
+      "position": {
+        "x": -0.5,
+        "y": -0.8
+      },
+      "velocity": {
+        "x": -2.773,
+        "y": 1.145
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B10",
+      "label": "10",
+      "kind": "puck",
+      "mass": 1.5,
+      "radius": 0.19,
+      "position": {
+        "x": 0.5,
+        "y": -0.8
+      },
+      "velocity": {
+        "x": 0.509,
+        "y": -1.087
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B11",
+      "label": "11",
+      "kind": "puck",
+      "mass": 2,
+      "radius": 0.215,
+      "position": {
+        "x": 1.5,
+        "y": -0.8
+      },
+      "velocity": {
+        "x": 0.494,
+        "y": 1.574
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B12",
+      "label": "12",
+      "kind": "puck",
+      "mass": 0.5,
+      "radius": 0.14,
+      "position": {
+        "x": 2.5,
+        "y": -0.8
+      },
+      "velocity": {
+        "x": -1.817,
+        "y": -1.053
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B13",
+      "label": "13",
+      "kind": "puck",
+      "mass": 1,
+      "radius": 0.165,
+      "position": {
+        "x": -2.5,
+        "y": 0
+      },
+      "velocity": {
+        "x": 2.491,
+        "y": -0.548
+      },
+      "restitution": 1,
+      "material": "ivory-enamel",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B14",
+      "label": "14",
+      "kind": "puck",
+      "mass": 1.5,
+      "radius": 0.19,
+      "position": {
+        "x": -1.5,
+        "y": 0
+      },
+      "velocity": {
+        "x": -1.725,
+        "y": 2.454
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B15",
+      "label": "15",
+      "kind": "puck",
+      "mass": 2,
+      "radius": 0.215,
+      "position": {
+        "x": -0.5,
+        "y": 0
+      },
+      "velocity": {
+        "x": -0.154,
+        "y": -1.19
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B16",
+      "label": "16",
+      "kind": "puck",
+      "mass": 0.5,
+      "radius": 0.14,
+      "position": {
+        "x": 0.5,
+        "y": 0
+      },
+      "velocity": {
+        "x": 1.262,
+        "y": 1.063
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B17",
+      "label": "17",
+      "kind": "puck",
+      "mass": 1,
+      "radius": 0.165,
+      "position": {
+        "x": 1.5,
+        "y": 0
+      },
+      "velocity": {
+        "x": -2.098,
+        "y": 0.087
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B18",
+      "label": "18",
+      "kind": "puck",
+      "mass": 1.5,
+      "radius": 0.19,
+      "position": {
+        "x": 2.5,
+        "y": 0
+      },
+      "velocity": {
+        "x": 1.808,
+        "y": -1.799
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B19",
+      "label": "19",
+      "kind": "puck",
+      "mass": 2,
+      "radius": 0.215,
+      "position": {
+        "x": -2.5,
+        "y": 0.8
+      },
+      "velocity": {
+        "x": -0.139,
+        "y": 2.997
+      },
+      "restitution": 1,
+      "material": "ivory-enamel",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B20",
+      "label": "20",
+      "kind": "puck",
+      "mass": 0.5,
+      "radius": 0.14,
+      "position": {
+        "x": -1.5,
+        "y": 0.8
+      },
+      "velocity": {
+        "x": -0.769,
+        "y": -0.921
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B21",
+      "label": "21",
+      "kind": "puck",
+      "mass": 1,
+      "radius": 0.165,
+      "position": {
+        "x": -0.5,
+        "y": 0.8
+      },
+      "velocity": {
+        "x": 1.635,
+        "y": 0.22
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B22",
+      "label": "22",
+      "kind": "puck",
+      "mass": 1.5,
+      "radius": 0.19,
+      "position": {
+        "x": 0.5,
+        "y": 0.8
+      },
+      "velocity": {
+        "x": -1.724,
+        "y": 1.199
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B23",
+      "label": "23",
+      "kind": "puck",
+      "mass": 2,
+      "radius": 0.215,
+      "position": {
+        "x": 1.5,
+        "y": 0.8
+      },
+      "velocity": {
+        "x": 0.56,
+        "y": -2.488
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B24",
+      "label": "24",
+      "kind": "puck",
+      "mass": 0.5,
+      "radius": 0.14,
+      "position": {
+        "x": 2.5,
+        "y": 0.8
+      },
+      "velocity": {
+        "x": 1.492,
+        "y": 2.603
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B25",
+      "label": "25",
+      "kind": "puck",
+      "mass": 1,
+      "radius": 0.165,
+      "position": {
+        "x": -2.5,
+        "y": 1.6
+      },
+      "velocity": {
+        "x": -1.143,
+        "y": -0.365
+      },
+      "restitution": 1,
+      "material": "ivory-enamel",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B26",
+      "label": "26",
+      "kind": "puck",
+      "mass": 1.5,
+      "radius": 0.19,
+      "position": {
+        "x": -1.5,
+        "y": 1.6
+      },
+      "velocity": {
+        "x": 1.498,
+        "y": -0.692
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B27",
+      "label": "27",
+      "kind": "puck",
+      "mass": 2,
+      "radius": 0.215,
+      "position": {
+        "x": -0.5,
+        "y": 1.6
+      },
+      "velocity": {
+        "x": -0.811,
+        "y": 1.937
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B28",
+      "label": "28",
+      "kind": "puck",
+      "mass": 0.5,
+      "radius": 0.14,
+      "position": {
+        "x": 0.5,
+        "y": 1.6
+      },
+      "velocity": {
+        "x": -0.863,
+        "y": -2.4
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B29",
+      "label": "29",
+      "kind": "puck",
+      "mass": 1,
+      "radius": 0.165,
+      "position": {
+        "x": 1.5,
+        "y": 1.6
+      },
+      "velocity": {
+        "x": 2.656,
+        "y": 1.396
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B30",
+      "label": "30",
+      "kind": "puck",
+      "mass": 1.5,
+      "radius": 0.19,
+      "position": {
+        "x": 2.5,
+        "y": 1.6
+      },
+      "velocity": {
+        "x": -1.16,
+        "y": 0.306
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    }
+  ],
+  "walls": [
+    {
+      "id": "WL",
+      "label": "Left",
+      "x1": -3.2,
+      "y1": -2.2,
+      "x2": -3.2,
+      "y2": 2.2,
+      "infinite": false,
+      "restitution": 1,
+      "locked": true
+    },
+    {
+      "id": "WR",
+      "label": "Right",
+      "x1": 3.2,
+      "y1": -2.2,
+      "x2": 3.2,
+      "y2": 2.2,
+      "infinite": false,
+      "restitution": 1,
+      "locked": true
+    },
+    {
+      "id": "WB",
+      "label": "Bottom",
+      "x1": -3.2,
+      "y1": -2.2,
+      "x2": 3.2,
+      "y2": -2.2,
+      "infinite": false,
+      "restitution": 1,
+      "locked": true
+    },
+    {
+      "id": "WT",
+      "label": "Top",
+      "x1": -3.2,
+      "y1": 2.2,
+      "x2": 3.2,
+      "y2": 2.2,
+      "infinite": false,
+      "restitution": 1,
+      "locked": true
+    }
+  ],
+  "spring": null,
+  "cradle": null,
+  "recoil": null,
+  "compliantWall": null,
+  "dissipatedEnergy": 0,
+  "externalWork": 0,
+  "externalImpulse": {
+    "x": 0,
+    "y": 0
+  }
+}

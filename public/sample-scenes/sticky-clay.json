@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "sticky-clay",
+  "title": "Worksheet 03 — Sticky Clay (Perfectly Inelastic)",
+  "model": "sticky-1d",
+  "gravity": 9.81,
+  "floorFrictionMu": 0,
+  "defaultRestitutionRule": "min",
+  "pairRestitutionOverrides": {},
+  "stickyMode": "head-on",
+  "systemIncludesWalls": false,
+  "time": 0,
+  "bodies": [
+    {
+      "id": "A",
+      "label": "A",
+      "kind": "clay",
+      "mass": 3,
+      "radius": 0.28,
+      "position": {
+        "x": -1.4,
+        "y": 0
+      },
+      "velocity": {
+        "x": 4,
+        "y": 0
+      },
+      "restitution": 0,
+      "material": "sakura-clay",
+      "pattern": "double",
+      "locked": false
+    },
+    {
+      "id": "B",
+      "label": "B",
+      "kind": "clay",
+      "mass": 1,
+      "radius": 0.22,
+      "position": {
+        "x": 0.6,
+        "y": 0
+      },
+      "velocity": {
+        "x": -2,
+        "y": 0
+      },
+      "restitution": 0,
+      "material": "sakura-clay",
+      "pattern": "solid",
+      "locked": false
+    }
+  ],
+  "walls": [],
+  "spring": null,
+  "cradle": null,
+  "recoil": null,
+  "compliantWall": null,
+  "dissipatedEnergy": 0,
+  "externalWork": 0,
+  "externalImpulse": {
+    "x": 0,
+    "y": 0
+  }
+}

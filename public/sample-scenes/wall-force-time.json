@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "wall-force-time",
+  "title": "Worksheet 07 — Compliant Wall Force-Time Bounce",
+  "model": "compliant-wall",
+  "gravity": 9.81,
+  "floorFrictionMu": 0,
+  "defaultRestitutionRule": "min",
+  "pairRestitutionOverrides": {},
+  "stickyMode": "off",
+  "systemIncludesWalls": false,
+  "time": 0,
+  "bodies": [
+    {
+      "id": "A",
+      "label": "A",
+      "kind": "puck",
+      "mass": 1,
+      "radius": 0.18,
+      "position": {
+        "x": -0.2,
+        "y": 0
+      },
+      "velocity": {
+        "x": 2,
+        "y": 0
+      },
+      "restitution": 1,
+      "material": "ceramic",
+      "pattern": "solid",
+      "locked": false
+    }
+  ],
+  "walls": [
+    {
+      "id": "CW",
+      "label": "Spring Wall",
+      "x1": 0.8,
+      "y1": -1.2,
+      "x2": 0.8,
+      "y2": 1.2,
+      "infinite": false,
+      "restitution": 1,
+      "locked": true
+    }
+  ],
+  "spring": null,
+  "cradle": null,
+  "recoil": null,
+  "compliantWall": {
+    "bodyId": "A",
+    "wallX": 0.8,
+    "wallSide": "right",
+    "stiffnessK": 1000,
+    "dampingC": 0,
+    "substepDt": 0.00002,
+    "inContact": false,
+    "maxCompression": 0,
+    "peakForce": 0,
+    "integratedImpulse": 0
+  },
+  "dissipatedEnergy": 0,
+  "externalWork": 0,
+  "externalImpulse": {
+    "x": 0,
+    "y": 0
+  }
+}

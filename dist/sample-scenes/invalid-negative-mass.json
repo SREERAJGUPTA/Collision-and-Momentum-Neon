@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "invalid-negative-mass",
+  "title": "INVALID QA FIXTURE — Negative Mass & Out-of-Range Restitution",
+  "model": "rigid-1d",
+  "gravity": 9.81,
+  "floorFrictionMu": 0,
+  "defaultRestitutionRule": "min",
+  "pairRestitutionOverrides": {},
+  "stickyMode": "off",
+  "systemIncludesWalls": false,
+  "time": 0,
+  "bodies": [
+    {
+      "id": "A",
+      "label": "A",
+      "kind": "cart",
+      "mass": -2,
+      "radius": 0.25,
+      "position": { "x": -1, "y": 0 },
+      "velocity": { "x": 2, "y": 0 },
+      "restitution": 1.5,
+      "material": "ivory-enamel",
+      "pattern": "solid",
+      "locked": false
+    },
+    {
+      "id": "B",
+      "label": "B",
+      "kind": "cart",
+      "mass": 1,
+      "radius": 0.25,
+      "position": { "x": 1, "y": 0 },
+      "velocity": { "x": -1, "y": 0 },
+      "restitution": 1,
+      "material": "sakura-lacquer",
+      "pattern": "stripe",
+      "locked": false
+    }
+  ],
+  "walls": [],
+  "spring": null,
+  "cradle": null,
+  "recoil": null,
+  "compliantWall": null
+}
